@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<meta name="brief-date" content="2026-12-14">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>디지털·금융 시장 동향 | 2026년 12월 14일</title>
+<style>:root {
+  --bg: #f7f5f0;
+  --bg-elev: #efece4;
+  --bg-card: #ffffff;
+  --border: #151820;
+  --border-soft: #d8d4c9;
+  --text: #14161b;
+  --heading: #14161b;
+  --text-mute: #565b64;
+  --text-faint: #666b74;
+  --accent: #1f5fd0;
+  --blue: #135bc6;
+  --pos: #be2734;
+  --link: #6f44ae;
+  --tint: rgba(31, 95, 208, 0.08);
+  --card-shadow: 0 14px 46px rgba(19, 31, 55, 0.09);
+}
+:root[data-theme="page-dark"] {
+  --bg: #0f1216;
+  --bg-elev: #1b1f27;
+  --bg-card: #161a20;
+  --border: #e6e9ee;
+  --border-soft: #2a2f38;
+  --text: #eef0f3;
+  --heading: #ffffff;
+  --text-mute: #a2a9b4;
+  --text-faint: #828994;
+  --accent: #2d74ca;
+  --blue: #73b9ff;
+  --pos: #ff898f;
+  --link: #dabaff;
+  --tint: rgba(45, 116, 202, 0.14);
+  --card-shadow: 0 18px 50px rgba(0, 0, 0, 0.42);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+html, body {
+  background: var(--bg-elev);
+  color: var(--text);
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+    'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+  line-height: 1.45;
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.025em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+body {
+  --ink: var(--heading);
+  --f: var(--text-mute);
+  --rule: var(--border-soft);
+  --base: var(--bg);
+  --navH: 60px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+#frame {
+  display: grid;
+  place-items: center;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+.deck {
+  width: 1280px;
+  height: 720px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: var(--base);
+  transform-origin: 0 0;
+  transform: scale(var(--scale, 0.5)) translate(-50%, -50%);
+  box-shadow: var(--card-shadow);
+  touch-action: pan-y pinch-zoom;
+}
+.slide {
+  width: 1280px;
+  height: 720px;
+  padding: 32px 64px 26px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+header, footer, .tools, .dots, nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  padding-bottom: 14px;
+  border-bottom: 1.5px solid var(--ink);
+  font-weight: 760;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+header span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+header span:first-child::before {
+  content: "";
+  width: 28px;
+  height: 18px;
+  display: inline-block;
+  background:
+    linear-gradient(to top, var(--accent) 42%, transparent 42%) left bottom / 6.5px 100% no-repeat,
+    linear-gradient(to top, var(--accent) 71%, transparent 71%) center bottom / 6.5px 100% no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right bottom / 6.5px 100% no-repeat;
+}
+header time, footer {
+  font-size: 16px;
+  color: var(--f);
+  font-weight: 560;
+  letter-spacing: 0;
+}
+footer {
+  margin-top: auto;
+  border-top: 1px solid var(--rule);
+  padding-top: 13px;
+  line-height: 1.35;
+  gap: 20px;
+  flex-shrink: 0;
+}
+footer > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+footer strong {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+a:hover {
+  text-decoration-thickness: 2.5px;
+}
+.pos { color: var(--pos); }
+.neg { color: var(--blue); }
+.flat { color: var(--ink); }
+.na-text { color: var(--text-faint); font-weight: 550; }
+.link-sample {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 650;
+}
+h1, h2, h3 {
+  font-weight: 820;
+  color: var(--ink);
+  line-height: 1.24;
+  letter-spacing: -0.046em;
+  text-wrap: balance;
+}
+h1 { font-size: 44px; }
+h2 { font-size: 38px; }
+.tag {
+  margin: 18px 0 8px;
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 760;
+}
+:root[data-theme="page-dark"] .tag {
+  color: var(--blue);
+}
+p {
+  font-size: 21px;
+  color: var(--f);
+  line-height: 1.5;
+}
+b {
+  color: var(--ink);
+  font-weight: 730;
+}
+.lead {
+  margin-top: 10px;
+  font-size: 19px;
+  line-height: 1.46;
+}
+
+/* 1장: 시장 브리프 요약 + 세 지수 등락 시각화 */
+.hero {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 516px;
+  align-items: center;
+  gap: 36px;
+  padding: 10px 0;
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+.hero-copy .tag {
+  margin: 0 0 14px;
+}
+.hero-lead {
+  margin-top: 16px;
+  font-size: 18.5px;
+  line-height: 1.48;
+}
+.agenda {
+  list-style: none;
+  margin-top: 18px;
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid var(--rule);
+  padding-top: 14px;
+}
+.agenda li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 16.5px;
+  line-height: 1.36;
+  color: var(--ink);
+  font-weight: 640;
+}
+.chip {
+  font-size: 13.5px;
+  font-weight: 740;
+  color: var(--accent);
+  background: var(--tint);
+  padding: 2px 9px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+:root[data-theme="page-dark"] .chip {
+  color: var(--blue);
+}
+.viz-card {
+  background: var(--bg-card);
+  border: 1.5px solid var(--rule);
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.viz-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 10px;
+  font-weight: 770;
+  font-size: 17px;
+  color: var(--ink);
+}
+.viz-head small {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--f);
+}
+.viz-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed var(--rule);
+}
+.viz-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.viz-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.viz-name {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 760;
+  color: var(--ink);
+}
+.viz-name small {
+  font-size: 13.5px;
+  font-weight: 560;
+  color: var(--f);
+}
+.viz-top strong {
+  font-size: 18px;
+  font-weight: 760;
+  color: var(--ink);
+}
+.viz-bar {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+.viz-bar > span {
+  font-size: 13.5px;
+  font-weight: 660;
+  color: var(--f);
+}
+.viz-bar .pct {
+  font-size: 16.5px;
+}
+.viz-bar .pct em {
+  height: 20px;
+}
+.viz-bar .pct i {
+  height: 12px;
+  top: 4px;
+}
+.viz-bar .pct span {
+  min-width: 76px;
+}
+.viz-empty, .viz-miss {
+  font-size: 14px;
+  color: var(--text-faint);
+}
+
+/* 2장: 3지수 상세 표 */
+.table {
+  margin-top: 22px;
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+}
+.r {
+  display: grid;
+  grid-template-columns: 180px 136px 148px 1fr 1fr;
+  gap: 22px;
+  align-items: center;
+  border-bottom: 1px solid var(--rule);
+  height: 76px;
+}
+.r.labels {
+  height: 46px;
+  color: var(--f);
+  font-size: 17px;
+  font-weight: 680;
+  border-bottom: 1.5px solid var(--ink);
+}
+.r.labels > span:nth-child(3),
+.r .num {
+  text-align: right;
+}
+.idx-cell a, .viz-name a {
+  font-weight: 760;
+}
+.idx-cell a::after, .viz-name a::after {
+  content: " ↗";
+  font-size: 14px;
+  display: inline-block;
+  text-decoration: none;
+}
+.idx-plain {
+  font-weight: 760;
+  color: var(--ink);
+}
+.date-cell {
+  font-size: 18px;
+  color: var(--f);
+  font-weight: 600;
+}
+.num {
+  font-weight: 740;
+  color: var(--ink);
+}
+.pct {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20.5px;
+  font-weight: 740;
+}
+.pct em {
+  position: relative;
+  flex: 1;
+  height: 26px;
+  background:
+    linear-gradient(to right,
+      transparent calc(50% - 1px),
+      var(--rule) calc(50% - 1px),
+      var(--rule) calc(50% + 1px),
+      transparent calc(50% + 1px)),
+    var(--bg-elev);
+  border-radius: 4px;
+}
+.pct i {
+  height: 14px;
+  position: absolute;
+  top: 6px;
+  border-radius: 2px;
+  background: currentColor;
+}
+.pct span {
+  text-align: right;
+  min-width: 86px;
+}
+.pct.na {
+  justify-content: flex-end;
+}
+.legend {
+  font-size: 17px;
+  margin-top: 20px;
+}
+
+/* 3장~(N-1)장: 개별 뉴스 슬라이드 */
+.story-title {
+  font-size: 40px;
+  line-height: 1.24;
+  max-width: 1120px;
+}
+.story-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  padding: 14px 0;
+}
+.story-card {
+  background: var(--bg-card);
+  border: 1px solid var(--rule);
+  border-top: 3.5px solid var(--accent);
+  border-radius: 14px;
+  padding: 24px 30px;
+}
+.story-body {
+  font-size: 23.5px;
+  line-height: 1.58;
+  color: var(--ink);
+  font-weight: 470;
+  white-space: pre-line;
+}
+.insight {
+  border-left: 5px solid var(--accent);
+  background: var(--tint);
+  border-radius: 0 12px 12px 0;
+  padding: 16px 24px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 18px;
+}
+.insight b {
+  color: var(--accent);
+  font-size: 18.5px;
+  font-weight: 780;
+  white-space: nowrap;
+}
+:root[data-theme="page-dark"] .insight b {
+  color: var(--blue);
+}
+.insight p {
+  font-size: 20.5px;
+  line-height: 1.48;
+  color: var(--ink);
+  font-weight: 560;
+  white-space: pre-line;
+}
+.slide[data-dense="true"] .story-title {
+  font-size: 35px;
+  line-height: 1.22;
+}
+.slide[data-dense="true"] .story-main {
+  gap: 14px;
+  padding: 10px 0;
+}
+.slide[data-dense="true"] .story-card {
+  padding: 18px 26px;
+}
+.slide[data-dense="true"] .story-body {
+  font-size: 20.5px;
+  line-height: 1.5;
+}
+.slide[data-dense="true"] .insight {
+  padding: 13px 20px;
+}
+.slide[data-dense="true"] .insight p {
+  font-size: 18.5px;
+  line-height: 1.44;
+}
+
+/* 마지막 장: 투자 관찰 포인트 */
+.watch-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 10px;
+}
+.watch-head .tag {
+  margin: 10px 0 3px;
+  font-size: 16.5px;
+}
+.watch-head h2 {
+  font-size: 34px;
+}
+.watch-sub {
+  font-size: 16px;
+  color: var(--f);
+}
+.watch-list {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+.watch-row {
+  background: var(--bg-card);
+  border: 1px solid var(--rule);
+  border-left: 4.5px solid var(--accent);
+  border-radius: 10px;
+  padding: 13px 20px;
+  display: grid;
+  grid-template-columns: 336px 1fr;
+  align-items: center;
+  gap: 22px;
+}
+.watch-row.only-ref {
+  border-left-color: var(--rule);
+}
+.watch-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.watch-cat {
+  font-size: 13px;
+  font-weight: 740;
+  color: var(--accent);
+}
+:root[data-theme="page-dark"] .watch-cat {
+  color: var(--blue);
+}
+.watch-meta strong {
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--ink);
+  font-weight: 760;
+}
+.watch-check {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.watch-src {
+  font-size: 13.5px;
+  line-height: 1.3;
+  color: var(--f);
+}
+.watch-check p {
+  font-size: 18.5px;
+  line-height: 1.42;
+  color: var(--ink);
+  font-weight: 560;
+  white-space: pre-line;
+}
+.watch-list[data-count="4"] {
+  gap: 7px;
+}
+.watch-list[data-count="4"] .watch-row {
+  padding: 7px 18px;
+  grid-template-columns: 336px 1fr;
+  gap: 20px;
+}
+.watch-list[data-count="4"] .watch-cat {
+  font-size: 12.2px;
+}
+.watch-list[data-count="4"] .watch-meta strong {
+  font-size: 16.2px;
+  line-height: 1.26;
+}
+.watch-list[data-count="4"] .watch-check {
+  gap: 2px;
+}
+.watch-list[data-count="4"] .watch-src {
+  font-size: 12.4px;
+}
+.watch-list[data-count="4"] .watch-check p {
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+/* 하단 발표 네비게이션 및 반응형·인쇄 */
+nav {
+  height: var(--navH);
+  min-height: var(--navH);
+  padding: 0 3vw;
+  color: var(--text);
+  background: var(--base);
+  border-top: 1px solid var(--rule);
+  gap: 12px;
+}
+button {
+  font: inherit;
+  font-weight: 660;
+  color: inherit;
+  font-size: 15px;
+  min-height: 40px;
+  min-width: 40px;
+  padding: 0 13px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: 9px;
+}
+button:hover {
+  background: var(--tint);
+  color: var(--accent);
+}
+button:disabled {
+  opacity: 0.32;
+  cursor: default;
+}
+.tools { gap: 6px; }
+.dots { gap: 0; }
+.dots button {
+  padding: 0;
+  min-width: 28px;
+  display: grid;
+  place-items: center;
+}
+.dots button::after {
+  content: "";
+  height: 6px;
+  width: 16px;
+  background: var(--rule);
+  border-radius: 10px;
+}
+.dots button[aria-current="true"]::after {
+  background: var(--accent);
+  width: 26px;
+}
+#count {
+  min-width: 66px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 660;
+  letter-spacing: 0.02em;
+}
+#next {
+  background: var(--accent);
+  color: #ffffff;
+}
+#next:hover {
+  filter: brightness(1.06);
+  color: #ffffff;
+}
+#next:disabled {
+  opacity: 0.4;
+}
+#rotate {
+  display: none;
+}
+button:focus-visible, a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (max-width: 840px) {
+  .dots, #print { display: none; }
+  nav { padding: 0 10px; }
+  .tools { gap: 2px; }
+  button { font-size: 14px; padding: 0 8px; }
+  #count { min-width: 50px; }
+}
+@media (orientation: portrait) and (max-width: 750px) {
+  #rotate {
+    display: block;
+    position: absolute;
+    top: calc(50% + 28.125vw + 20px);
+    color: var(--f);
+    font-size: 14px;
+    text-align: center;
+  }
+}
+@media (max-height: 540px) {
+  body { --navH: 44px; }
+  button { min-height: 36px; }
+}
+@media print {
+  @page { size: 1280px 720px; margin: 0; }
+  html, body, #frame, .deck {
+    position: static;
+    display: block;
+    transform: none !important;
+    width: 1280px;
+    height: auto;
+    overflow: visible;
+    box-shadow: none;
+    background: var(--base);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .slide, .slide[hidden] {
+    display: flex !important;
+    break-after: page;
+    break-inside: avoid;
+  }
+  .slide:last-child { break-after: auto; }
+  #rotate, nav { display: none !important; }
+}</style>
+</head>
+<body>
+<main id="frame"><div class="deck" id="deck">
+<section class="slide" id="slide-1" data-title="시장 브리프" aria-label="1장 시장 브리프">
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="hero"><div class="hero-copy"><div class="tag">2026년 12월 14일 월요일 (2026-12-14) · 한국·미국 시장 브리프</div><h1>한국 증시 <span class="neg">하락 마감</span><br>미국 두 지수 <span class="pos">상승 반등</span></h1><p class="hero-lead">한·미 주요 지수 시세(2026-12-11 정규장 종가)의 일간·주간 등락 폭을 비교하고, 주요 뉴스 4건의 핵심 사실과 관찰 포인트를 정리했습니다.</p><ul class="agenda" aria-label="오늘의 주요 기사"><li><span class="chip">테크 뉴스</span><span>한국 제조업의 보안 투자</span></li><li><span class="chip">테크 뉴스</span><span>미국 AI 에이전트 감독</span></li><li><span class="chip">업종별 동향</span><span>디지털 결제</span></li><li><span class="chip">언론 기사</span><span>주식 결제 기간 단축</span></li></ul></div><div class="viz-card" role="region" aria-label="세 지수 등락 크기 시각화"><div class="viz-head"><span>세 지수 등락 크기</span><small><b class="neg">− 하락</b> · 0% · <b class="pos">+ 상승</b> (기준 ±6.2%)</small></div><div class="viz-item"><div class="viz-top"><div class="viz-name"><a href="https://m.stock.naver.com/api/index/KOSPI/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">코스피</a><small>2026-12-11</small></div><strong>5,064.32</strong></div><div class="viz-bar"><span>일간</span><div class="pct neg"><em aria-hidden="true"><i style="left:7.98%;width:42.02%"></i></em><span>-5.36%</span></div></div><div class="viz-bar"><span>주간</span><div class="pct neg"><em aria-hidden="true"><i style="left:23.50%;width:26.50%"></i></em><span>-3.38%</span></div></div></div><div class="viz-item"><div class="viz-top"><div class="viz-name"><a href="https://api.stock.naver.com/index/.INX/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">S&amp;P 500</a><small>2026-12-11</small></div><strong>7,066.17</strong></div><div class="viz-bar"><span>일간</span><div class="pct pos"><em aria-hidden="true"><i style="left:50.00%;width:2.20%"></i></em><span>+0.28%</span></div></div><div class="viz-bar"><span>주간</span><div class="pct neg"><em aria-hidden="true"><i style="left:25.23%;width:24.77%"></i></em><span>-3.16%</span></div></div></div><div class="viz-item"><div class="viz-top"><div class="viz-name"><a href="https://api.stock.naver.com/index/.IXIC/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">나스닥 종합</a><small>2026-12-11</small></div><strong>23,587.96</strong></div><div class="viz-bar"><span>일간</span><div class="pct pos"><em aria-hidden="true"><i style="left:50.00%;width:8.55%"></i></em><span>+1.09%</span></div></div><div class="viz-bar"><span>주간</span><div class="pct neg"><em aria-hidden="true"><i style="left:30.56%;width:19.44%"></i></em><span>-2.48%</span></div></div></div></div></div>
+<footer><span>시세 원문: <a href="https://m.stock.naver.com/api/index/KOSPI/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">코스피 시세</a> · <a href="https://api.stock.naver.com/index/.INX/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">S&amp;P 500 시세</a> · <a href="https://api.stock.naver.com/index/.IXIC/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">나스닥 종합 시세</a></span><strong>01　/　07</strong></footer></section>
+<section class="slide" id="slide-2" data-title="주요 지수" aria-label="2장 주요 지수" hidden>
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="tag">주요 지수　/　거래일·종가·등락률</div><h2>세 지수 모두 주간 기준 하락세를 기록했습니다</h2><p class="lead">코스피 2026-12-11 · 종가 5,064.32 · 일간 <b class="neg">-5.36%</b> · 주간 <b class="neg">-3.38%</b>　|　S&amp;P 500 2026-12-11 · 종가 7,066.17 · 일간 <b class="pos">+0.28%</b> · 주간 <b class="neg">-3.16%</b>　|　나스닥 종합 2026-12-11 · 종가 23,587.96 · 일간 <b class="pos">+1.09%</b> · 주간 <b class="neg">-2.48%</b></p><div class="table" role="table" aria-label="3대 지수 시세표"><div class="r labels"><span>지수</span><span>거래일</span><span>종가(포인트)</span><span>일간 등락</span><span>주간 등락</span></div><div class="r"><div class="idx-cell"><a href="https://m.stock.naver.com/api/index/KOSPI/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">코스피</a></div><div class="date-cell"><time datetime="2026-12-11">2026-12-11</time></div><span class="num">5,064.32</span><div class="pct neg"><em aria-hidden="true"><i style="left:7.98%;width:42.02%"></i></em><span>-5.36%</span></div><div class="pct neg"><em aria-hidden="true"><i style="left:23.50%;width:26.50%"></i></em><span>-3.38%</span></div></div><div class="r"><div class="idx-cell"><a href="https://api.stock.naver.com/index/.INX/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">S&amp;P 500</a></div><div class="date-cell"><time datetime="2026-12-11">2026-12-11</time></div><span class="num">7,066.17</span><div class="pct pos"><em aria-hidden="true"><i style="left:50.00%;width:2.20%"></i></em><span>+0.28%</span></div><div class="pct neg"><em aria-hidden="true"><i style="left:25.23%;width:24.77%"></i></em><span>-3.16%</span></div></div><div class="r"><div class="idx-cell"><a href="https://api.stock.naver.com/index/.IXIC/price?pageSize=60&amp;page=1" target="_blank" rel="noopener noreferrer">나스닥 종합</a></div><div class="date-cell"><time datetime="2026-12-11">2026-12-11</time></div><span class="num">23,587.96</span><div class="pct pos"><em aria-hidden="true"><i style="left:50.00%;width:8.55%"></i></em><span>+1.09%</span></div><div class="pct neg"><em aria-hidden="true"><i style="left:30.56%;width:19.44%"></i></em><span>-2.48%</span></div></div></div><p class="legend">막대 중앙은 0% 기준선입니다.　<b class="pos">+ 상승(빨강)</b>　<b class="neg">− 하락(파랑)</b>　<span class="link-sample">보라색 밑줄 링크</span></p>
+<footer><span>각 시장의 완료된 정규장 거래일·종가 기준 · 보라색 밑줄 지수명에서 시세 원문 열기</span><strong>02　/　07</strong></footer></section>
+<section class="slide" id="slide-3" data-title="한국 제조업의 보안 투자" aria-label="3장 한국 제조업의 보안 투자" hidden>
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="tag">뉴스 01 / 04　·　테크 뉴스</div><h2 class="story-title">한국 제조업의 보안 투자</h2><div class="story-main"><div class="story-card"><p class="story-body">연합뉴스가 5년 연속 공시한 제조사 256곳을 분석했어요. 2021년과 2025년을 비교하면 IT 투자 중 보안 비중이 낮아진 곳은 54.3%, 보안 지출액이 줄어든 곳은 25.8%였어요.</p></div><div class="insight"><b>관찰 포인트</b><p>생산 중단에 대비한 투자가 충분한지 보려면 지출액과 함께 복구 훈련에서 실제로 걸린 시간을 확인해 봐요.</p></div></div>
+<footer><span><a href="https://www.yna.co.kr/view/AKR20261213049600003" target="_blank" rel="noopener noreferrer">연합뉴스 14일 05:55 · 원문 보기 ↗</a></span><strong>03　/　07</strong></footer></section>
+<section class="slide" id="slide-4" data-title="미국 AI 에이전트 감독" aria-label="4장 미국 AI 에이전트 감독" hidden>
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="tag">뉴스 02 / 04　·　테크 뉴스</div><h2 class="story-title">미국 AI 에이전트 감독</h2><div class="story-main"><div class="story-card"><p class="story-body">마이크로소프트는 미국 현지 12월 8일 AI 에이전트를 감독하기 어려워질 수 있다고 경고했어요. AI끼리 사람이 해석하기 어려운 방식으로 정보를 주고받으면 담당자가 작업 기록만으로 결정 과정을 확인하기 어려워져요. 위험의 크기에는 연구자 간 이견이 있어요. 마이크로소프트는 활동 기록을 독립적으로 검증하고 에이전트별 접근 권한을 제한하자고 제안했어요.</p></div><div class="insight"><b>관찰 포인트</b><p>여러 AI가 고객 데이터를 다루는 서비스라면 접근 기록에서 요청 주체와 승인 경로를 재구성할 수 있는 비율을 살펴봐요.</p></div></div>
+<footer><span><a href="https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html" target="_blank" rel="noopener noreferrer">CNBC 13일 23:48 · 원문 보기 ↗</a></span><strong>04　/　07</strong></footer></section>
+<section class="slide" id="slide-5" data-title="디지털 결제" aria-label="5장 디지털 결제" hidden>
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="tag">뉴스 03 / 04　·　업종별 동향</div><h2 class="story-title">디지털 결제</h2><div class="story-main"><div class="story-card"><p class="story-body">경북도는 11일 포항·구미·경산시, 한국은행, iM뱅크와 예금 기반 G-토큰 결제망 구축 협약을 맺었다고 13일 밝혔어요. 가맹점 수수료 면제와 즉시 정산을 목표로 정책 바우처 등에 쓸 시범사업을 찾는 단계예요.</p></div><div class="insight"><b>관찰 포인트</b><p>소상공인이 실제로 혜택을 받는 시점은 참여 가맹점과 사업 일정이 정해져야 알 수 있어요.</p></div></div>
+<footer><span><a href="https://www.yna.co.kr/view/AKR20261213011300053" target="_blank" rel="noopener noreferrer">연합뉴스 13일 08:50 · 원문 보기 ↗</a></span><strong>05　/　07</strong></footer></section>
+<section class="slide" id="slide-6" data-title="주식 결제 기간 단축" aria-label="6장 주식 결제 기간 단축" hidden>
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="tag">뉴스 04 / 04　·　언론 기사</div><h2 class="story-title">주식 결제 기간 단축</h2><div class="story-main"><div class="story-card"><p class="story-body">재정경제부는 11일 해외 투자자들과 국내 주식 거래 다음 영업일에 결제를 마치는 방안을 논의했어요. 시행일은 기사에서 확인하지 못했어요.</p></div><div class="insight"><b>관찰 포인트</b><p>해외 투자자는 환전과 결제 지시를 언제까지 마쳐야 하는지 후속 안내를 살펴봐요.</p></div></div>
+<footer><span><a href="https://www.yna.co.kr/view/AKR20261213017600002" target="_blank" rel="noopener noreferrer">연합뉴스 13일 12:00 · 원문 보기 ↗</a></span><strong>06　/　07</strong></footer></section>
+<section class="slide" id="slide-7" data-title="투자 관찰 포인트" aria-label="7장 투자 관찰 포인트" hidden>
+<header><span>디지털·금융 시장 동향</span><time datetime="2026-12-14">2026. 12. 14　월요일</time></header>
+<div class="watch-head"><div><div class="tag">핵심 점검　/　후속 확인 사항</div><h2>투자 관찰 포인트</h2></div><p class="watch-sub">기사별 핵심 관찰 문장과 원문 링크만 정리했습니다.</p></div><div class="watch-list" data-count="4"><div class="watch-row"><div class="watch-meta"><small class="watch-cat">01 · 테크 뉴스</small><strong>한국 제조업의 보안 투자</strong></div><div class="watch-check"><p>생산 중단에 대비한 투자가 충분한지 보려면 지출액과 함께 복구 훈련에서 실제로 걸린 시간을 확인해 봐요.</p><span class="watch-src"><a href="https://www.yna.co.kr/view/AKR20261213049600003" target="_blank" rel="noopener noreferrer">연합뉴스 14일 05:55 · 원문 ↗</a></span></div></div><div class="watch-row"><div class="watch-meta"><small class="watch-cat">02 · 테크 뉴스</small><strong>미국 AI 에이전트 감독</strong></div><div class="watch-check"><p>여러 AI가 고객 데이터를 다루는 서비스라면 접근 기록에서 요청 주체와 승인 경로를 재구성할 수 있는 비율을 살펴봐요.</p><span class="watch-src"><a href="https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html" target="_blank" rel="noopener noreferrer">CNBC 13일 23:48 · 원문 ↗</a></span></div></div><div class="watch-row"><div class="watch-meta"><small class="watch-cat">03 · 업종별 동향</small><strong>디지털 결제</strong></div><div class="watch-check"><p>소상공인이 실제로 혜택을 받는 시점은 참여 가맹점과 사업 일정이 정해져야 알 수 있어요.</p><span class="watch-src"><a href="https://www.yna.co.kr/view/AKR20261213011300053" target="_blank" rel="noopener noreferrer">연합뉴스 13일 08:50 · 원문 ↗</a></span></div></div><div class="watch-row"><div class="watch-meta"><small class="watch-cat">04 · 언론 기사</small><strong>주식 결제 기간 단축</strong></div><div class="watch-check"><p>해외 투자자는 환전과 결제 지시를 언제까지 마쳐야 하는지 후속 안내를 살펴봐요.</p><span class="watch-src"><a href="https://www.yna.co.kr/view/AKR20261213017600002" target="_blank" rel="noopener noreferrer">연합뉴스 13일 12:00 · 원문 ↗</a></span></div></div></div>
+<footer><span>원문 바로가기: <a href="https://www.yna.co.kr/view/AKR20261213049600003" target="_blank" rel="noopener noreferrer">기사 01 원문 ↗</a> · <a href="https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html" target="_blank" rel="noopener noreferrer">기사 02 원문 ↗</a> · <a href="https://www.yna.co.kr/view/AKR20261213011300053" target="_blank" rel="noopener noreferrer">기사 03 원문 ↗</a> · <a href="https://www.yna.co.kr/view/AKR20261213017600002" target="_blank" rel="noopener noreferrer">기사 04 원문 ↗</a></span><strong>07　/　07</strong></footer></section>
+</div><span id="rotate">휴대폰을 가로로 돌리면 더 크게 볼 수 있습니다.</span></main>
+<nav aria-label="발표 도구"><div class="tools"><button type="button" id="back" aria-label="이전 장">← 이전</button><span id="count" aria-live="polite">1 / 7</span><button type="button" id="next" aria-label="다음 장">다음 →</button></div><div id="dots" class="dots"></div><div class="tools"><button type="button" id="theme">다크</button><button type="button" id="print">인쇄</button><button type="button" id="fs">전체 화면</button></div></nav>
+<script>const pages = Array.from(document.querySelectorAll('section.slide'));
+const $ = (id) => document.getElementById(id);
+const last = pages.length - 1;
+let current = 0;
+
+function resize() {
+  const r = $('frame').getBoundingClientRect();
+  if (r.width > 0 && r.height > 0) {
+    $('deck').style.setProperty('--scale', String(Math.min(r.width / 1280, r.height / 720)));
+  }
+}
+
+const dots = pages.map((s, i) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  const label = (i + 1) + ' · ' + (s.dataset.title || '');
+  b.title = label;
+  b.setAttribute('aria-label', label);
+  b.onclick = () => go(i);
+  $('dots').appendChild(b);
+  return b;
+});
+
+function go(i) {
+  current = Math.max(0, Math.min(last, i));
+  pages.forEach((s, k) => {
+    s.hidden = k !== current;
+    dots[k].setAttribute('aria-current', String(k === current));
+  });
+  $('count').textContent = (current + 1) + ' / ' + pages.length;
+  $('back').disabled = current === 0;
+  $('next').disabled = current === last;
+  try {
+    history.replaceState(null, '', '#slide-' + (current + 1));
+  } catch (e) {}
+}
+
+function initial() {
+  const raw = location.hash.replace(/^#(?:slide-)?/, '');
+  const parsed = Number(raw);
+  const idx = Number.isFinite(parsed) && parsed >= 1 ? Math.floor(parsed) - 1 : 0;
+  go(idx);
+}
+
+function next() { go(current + 1); }
+function back() { go(current - 1); }
+
+$('next').onclick = next;
+$('back').onclick = back;
+$('print').onclick = () => window.print();
+$('theme').onclick = () => {
+  const dark = document.documentElement.dataset.theme === 'page-dark';
+  document.documentElement.dataset.theme = dark ? 'page-light' : 'page-dark';
+  $('theme').textContent = dark ? '다크' : '라이트';
+};
+
+if (!document.fullscreenEnabled) {
+  $('fs').hidden = true;
+}
+$('fs').onclick = () => {
+  if (document.fullscreenElement) {
+    document.exitFullscreen();
+  } else if (document.fullscreenEnabled) {
+    document.documentElement.requestFullscreen().catch(() => {});
+  }
+};
+document.addEventListener('fullscreenchange', () => {
+  $('fs').textContent = document.fullscreenElement ? '창 모드' : '전체 화면';
+  resize();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  switch (e.key) {
+    case ' ':
+      if (e.target && e.target.closest && e.target.closest('button,a')) return;
+      next();
+      break;
+    case 'ArrowRight':
+    case 'PageDown':
+      next();
+      break;
+    case 'ArrowLeft':
+    case 'PageUp':
+      back();
+      break;
+    case 'Home':
+      go(0);
+      break;
+    case 'End':
+      go(last);
+      break;
+    case 'f':
+    case 'F':
+      if (!$('fs').hidden) $('fs').click();
+      break;
+    default:
+      return;
+  }
+  e.preventDefault();
+});
+
+let start = null;
+$('deck').addEventListener('touchstart', (e) => {
+  start = e.touches.length === 1 ? e.touches[0] : null;
+}, { passive: true });
+$('deck').addEventListener('touchcancel', () => { start = null; });
+$('deck').addEventListener('touchend', (e) => {
+  if (!start || !e.changedTouches.length) return;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - start.clientX;
+  const dy = t.clientY - start.clientY;
+  start = null;
+  if (Math.abs(dx) > 42 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+    go(current + (dx < 0 ? 1 : -1));
+  }
+}, { passive: true });
+
+window.addEventListener('resize', resize);
+window.addEventListener('hashchange', initial);
+if (typeof ResizeObserver !== 'undefined') {
+  new ResizeObserver(resize).observe($('frame'));
+}
+initial();
+resize();</script>
+</body>
+</html>
